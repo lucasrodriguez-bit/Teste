@@ -1,0 +1,6 @@
+{
+  "name": "Rat Run: Cat Escape",
+  "description": "A retro Pac-Man style game where you play as a cute mouse escaping from hungry cats in a cheese-filled maze.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
